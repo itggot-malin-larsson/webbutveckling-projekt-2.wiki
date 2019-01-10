@@ -1,3 +1,6 @@
+# 2018-01-10
+### Jag ändrade lite småsaker på sidan och några saker som inte skulle se så ut på mobile devices. Det jag hade svårt för var att jag inte riktigt visste hur jag skulle lägga mina posts i main. Om jag bara skulle lägga in dem och centrera dem i main eller göra ett grid för allting. Nästa lektion ska jag fortsätta med main och lägga in alla posts och förhoppningsvis även börja på sida 3 om jag känner att jag har tid.
+
 # 2018-12-20
 ### Mellan förra lektionen och denna lektionen började jag med första sidan. Det kom upp många problem på vägen som till exempel att min titel "Santa's" som skulle ändras till "Satan's" blev konstig eftersom bokstäverna lade sig i varandra. Detta löste jag sedan på lektionen genom att byta ut vw till rem. Knappen för att aktivera mitt cover som skulle gå upp på skärmen slutade fungera under flera tillfällen eftersom andra saker lade sig ovanför. Jag blev klar med cover men ska göra några få finjusteringar senare. Nästa lektion ska jag fortsätta på sidan som ligger under mitt cover.
 
