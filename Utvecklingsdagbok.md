@@ -1,5 +1,8 @@
+#2019-01-24
+### Mellan förra lektionen och denna lektionen lade jag till overflow på sidan så att man inte kunde scrolla på sidan och se allt content i main under cover innan det åkte upp. Den här lektionen ändrade jag recipe-boxarna eftersom de var för höga och jag började lägga in bilder och information. Det som var svårast var att hitta bilder som gick att repeata utan att det syntes skåror vid varje ny bild. 
+
 #2019-01-17
-### Jag började på mina posts på första sidan. Jag visste att det skulle bli problem när jag lade till mer information på första sidan eftersom cover endast skulle ligga över 100vh av sidan medan ny information syntes under. Hann inte fixa detta men vet hur jag ska göra. Nästa lektion ska jag lägga overflow på sidan så att man inte kan scrolla och att deta tas bort när mitt cover åker upp på sidan. 
+### Jag började på mina posts på första sidan. Jag visste att det skulle bli problem när jag lade till mer information på första sidan eftersom cover endast skulle ligga över 100vh av sidan medan ny information syntes under. Hann inte fixa detta men vet hur jag ska göra. Nästa lektion ska jag lägga overflow på sidan så att man inte kan scrolla och att detta tas bort när mitt cover åker upp på sidan. 
 
 # 2019-01-10
 ### Jag ändrade lite småsaker på sidan och några saker som inte skulle se så ut på mobile devices. Det jag hade svårt för var att jag inte riktigt visste hur jag skulle lägga mina posts i main. Om jag bara skulle lägga in dem och centrera dem i main eller göra ett grid för allting. Nästa lektion ska jag fortsätta med main och lägga in alla posts och förhoppningsvis även börja på sida 3 om jag känner att jag har tid.
